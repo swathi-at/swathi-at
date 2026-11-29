@@ -67,16 +67,7 @@
 
 
 
-</td>
-<td width="35%" align="center" valign="middle">
 
-<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Swathi&backgroundColor=ffd5dc" width="200" alt="Personal avatar illustration"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
 
 <!-- ================= TECH STACK ================= -->
 
