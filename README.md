@@ -34,37 +34,38 @@
 
 <!-- ================= ABOUT ME ================= -->
 
+
 <!-- ================= ABOUT ME ================= -->
 
 <h2 align="center">🌷 About Me</h2>
 
-<div align="center">
+<p align="center">
+  🎓 B.E. Computer Science Engineering Graduate
+  <br/><br/>
+  📊 Passionate about Data Science and Data Analytics.
+  <br/><br/>
+  🤖 Interested in Artificial Intelligence and Machine Learning.
+  <br/><br/>
+  🐍 Enjoy working with Python, SQL and data-driven technologies.
+  <br/><br/>
+  💡 Love exploring new technologies and solving problems.
+  <br/><br/>
+  🌱 Continuously learning and improving my technical skills.
+  <br/><br/>
+  🎯 Aspiring to build meaningful and intelligent applications.
+</p>
 
-🎓 **B.E. Computer Science Engineering Graduate**
+<h3 align="center">💻 Current Focus</h3>
 
-📊 Passionate about Data Science and Data Analytics.
+<p align="center">
+  Python · Machine Learning · SQL · Data Analytics
+</p>
 
-🤖 Interested in Artificial Intelligence and Machine Learning.
+<p align="center">
+  🎓 <b>CGPA: 8.36/10</b>
+</p>
 
-🐍 Enjoy working with Python, SQL and data-driven technologies.
 
-💡 Love exploring new technologies and solving problems.
-
-🌱 Continuously learning and improving my technical skills.
-
-🎯 Aspiring to build meaningful and intelligent applications.
-
-<br/>
-
-**💻 Current Focus**
-
-Python · Machine Learning · SQL · Data Analytics
-
-<br/>
-
-**🎓 CGPA: 8.36/10**
-
-</div>
 
 </td>
 <td width="35%" align="center" valign="middle">
