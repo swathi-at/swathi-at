@@ -34,25 +34,37 @@
 
 <!-- ================= ABOUT ME ================= -->
 
+<!-- ================= ABOUT ME ================= -->
+
 <h2 align="center">🌷 About Me</h2>
 
-<table align="center">
-<tr>
-<td width="65%" valign="middle">
+<div align="center">
 
-### ✨ A Little About Me
+🎓 **B.E. Computer Science Engineering Graduate**
 
-- 🎓 B.E. Computer Science Engineering Graduate.
-- 📊 Passionate about Data Science and Data Analytics.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🐍 Enjoy working with Python, SQL and data-driven technologies.
-- 💡 Love exploring new technologies and solving problems.
-- 🌱 Continuously learning and improving my technical skills.
-- 🎯 Aspiring to build meaningful and intelligent applications.
+📊 Passionate about Data Science and Data Analytics.
 
-**Current Focus:** Python | Machine Learning | SQL | Data Analytics
+🤖 Interested in Artificial Intelligence and Machine Learning.
 
-**CGPA:** 8.36/10
+🐍 Enjoy working with Python, SQL and data-driven technologies.
+
+💡 Love exploring new technologies and solving problems.
+
+🌱 Continuously learning and improving my technical skills.
+
+🎯 Aspiring to build meaningful and intelligent applications.
+
+<br/>
+
+**💻 Current Focus**
+
+Python · Machine Learning · SQL · Data Analytics
+
+<br/>
+
+**🎓 CGPA: 8.36/10**
+
+</div>
 
 </td>
 <td width="35%" align="center" valign="middle">
@@ -181,27 +193,20 @@ Python · Pandas · Scikit-learn · NumPy
 
 <br/>
 
-<!-- ================= ACTIVITY GRAPH ================= -->
+<!-- ================= GITHUB CONTRIBUTIONS ================= -->
 
-<h2 align="center">🌸 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=swathi-at&bg_color=191724&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=false&custom_title=My%20GitHub%20Activity" width="95%" alt="GitHub activity graph"/>
-</p>
-
-<br/>
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-<h2 align="center">🐍 My Contribution Snake</h2>
+<h2 align="center">🌸 My GitHub Journey</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swathi-at/swathi-at/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/swathi-at/swathi-at/output/github-contribution-grid-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/swathi-at/swathi-at/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
-  </picture>
+  <i>Every contribution is a step towards learning something new.</i>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Keep%20Learning-FF69B4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Keep%20Building-EF93C4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Keep%20Growing-F8BBD0?style=for-the-badge"/>
+</p>
+
 
 <!--
 Create this file:
@@ -252,27 +257,16 @@ jobs:
 
 <p align="center">
 
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+  <a href="https://www.linkedin.com/in/swathi-k-data">
     <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
-  <a href="https://x.com/YOUR_X_USERNAME">
-    <img src="https://img.shields.io/badge/X-F8BBD0?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
 
-  <a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME">
+  <a href="https://instagram.com/cra_fted_glow">
     <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 
-  <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
-    <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-
-  <a href="https://www.youtube.com/@YOUR_YOUTUBE_USERNAME">
-    <img src="https://img.shields.io/badge/YouTube-F8BBD0?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:swathikumarkm11@gmail.com">
     <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 
